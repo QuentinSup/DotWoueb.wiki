@@ -57,6 +57,8 @@ Arguments:
 * **$offset**: The SQL offset value (default null)
 * **$limit**: The SQL limit value (default null)
 
+return **true** if there is more than one record found
+
 ###  select()
 
 Alternative to find() with fetch set to true
@@ -75,3 +77,19 @@ Arguments:
 * **$orderBy**: the SQL part of orderBy (default null)
 * **$offset**: The SQL offset value (default null)
 * **$limit**: The SQL limit value (default null)
+
+## fetch()
+
+Use this method to access to the next record and fetch values to the current object
+
+`
+    do {
+        ...
+    } while($doc -> fetch());
+`
+
+return **false** is there is no more record
+
+## N()
+
+This method return the number of rows found
