@@ -79,6 +79,7 @@ class mycontroller extends dwBasicController {
 
 Multi @Mapping is also supported
 
+```
 /**
  * @Mapping(value = '/goto')
  */
@@ -95,4 +96,5 @@ class mycontroller extends dwBasicController {
 }
 ```
 
-> Use `http://yoururl.com/goto/main` or `http://yoururl.com/goto/main2` to show 'hello world !'
+> Use `http://yoururl.com/goto/main` 
+> or `http://yoururl.com/goto/main2` to show 'hello world !'
