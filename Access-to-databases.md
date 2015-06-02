@@ -2,9 +2,11 @@ To connect to a db, you need to specify a connector into app web-inf/config.xml
 
 ### Add connector to config.xml
 
-`<connectors>
-	<connector name="db" type="dbi" dsn="mysqli://user:password@host:port/database" autoconnect="1" />
-</connectors>`
+`
+    <connectors>
+        <connector name="db" type="dbi" dsn="mysqli://user:password@host:port/database" autoconnect="1" />
+    </connectors>
+`
 
 * **name**: A custom name to access the connector into the code
 * **type** : specify the database connector to use (need to be 'dbi')
