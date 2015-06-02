@@ -94,4 +94,4 @@ return **false** is there is no more record
 
 ## N()
 
-This method return the number of rows found
+This method return the number of records found
