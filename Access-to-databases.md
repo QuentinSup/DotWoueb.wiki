@@ -1,6 +1,6 @@
 To connect to a db, you need to specify a connector into app web-inf/config.xml
 
-## Add connector to config.xml
+### Add connector to config.xml
 
 `<connectors>
 	<connector name="db" type="dbi" dsn="mysqli://user:password@host:port/database" autoconnect="1" />
@@ -11,7 +11,7 @@ To connect to a db, you need to specify a connector into app web-inf/config.xml
 * **dsn** : the string dsn to access the database (mysqli is used to access mysql databases)
 * **autoconnect** : set "1" to auto initialize the connection to the database (recommanded). You can use "0" but in this case the connection need to be set manually
 
-## Access to the database object
+### Access to the database object
 
 Then, you cann access to the database connection using
 
@@ -19,11 +19,11 @@ Then, you cann access to the database connection using
 
 `$db = db::App() -> getConnector("db");`
 
-## Use the table factory
+### Use the table factory
 
 `$doc = $db -> factory("documents");`
 
-## Get a record
+### Get a record
 
 This will find record where 'id' value is '1'
 
@@ -37,7 +37,7 @@ or
     $doc -> find(array("id" => "1"));
 `
 
-## List records
+### List records
 
 `
     $doc -> find();
@@ -46,7 +46,9 @@ or
     } while($doc -> fetch());
 `
 
-## find()
+## Methods
+
+### find()
 
 Arguments:
 * **$values**: an array of values to initialize properties (default null)
@@ -55,7 +57,7 @@ Arguments:
 * **$offset**: The SQL offset value (default null)
 * **$limit**: The SQL limit value (default null)
 
-## select()
+###  select()
 
 Alternative to find() with fetch set to true
 
@@ -65,7 +67,7 @@ Arguments:
 * **$offset**: The SQL offset value (default null)
 * **$limit**: The SQL limit value (default null)
 
-## search()
+### search()
 
 Alternative to find() with $fetch set to true and $values to null
 
