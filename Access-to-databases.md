@@ -56,24 +56,26 @@ Arguments:
 * **$fetch**: Set **true** to autofetch first record (default true)
 * **$offset**: The SQL offset value (default null)
 * **$limit**: The SQL limit value (default null)
+* **$where** : Optional SQL string to clause WHERE (default null)
 
 return **true** if there is more than one record found
 
 ###  select()
 
-Alternative to find() with fetch set to true
-
+Alternative to find() with $fetch set to true and $values to null
+ 
 Arguments:
-* **$values**: an array of values to initialize properties (default null)
+* **$where**: Optional SQL string to clause WHERE (default null)
 * **$orderBy**: the SQL part of orderBy (default null)
 * **$offset**: The SQL offset value (default null)
 * **$limit**: The SQL limit value (default null)
 
 ### search()
 
-Alternative to find() with $fetch set to true and $values to null
+Alternative to find() with $fetch set to true and $where to null
 
 Arguments:
+* **$values**: an array of values to initialize properties (default null)
 * **$orderBy**: the SQL part of orderBy (default null)
 * **$offset**: The SQL offset value (default null)
 * **$limit**: The SQL limit value (default null)
