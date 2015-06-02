@@ -59,7 +59,6 @@ class mycontroller extends dwBasicController {
 It is also possible to combine the @Mapping annotation of the method with the global class annotations.
 
 ```
-
 /**
  * @Mapping(value = '/goto')
  */
