@@ -27,13 +27,49 @@ Then, you cann access to the database connection using
 
 This will find record where 'id' value is '1'
 
-`$doc -> id = "1"; $doc -> find();`
+`
+    $doc -> id = "1"; $doc -> find();
+`
 
 or
 
-`$doc -> find(array("id" => "1"));`
+`
+    $doc -> find(array("id" => "1"));
+`
 
 ## List records
 
-`$doc -> find();`
-`do { echo $doc -> id; } while($doc -> fetch());`
+`
+    $doc -> find();
+    do { 
+        echo $doc -> id; 
+    } while($doc -> fetch());
+`
+
+## find()
+
+Arguments:
+* **$values**: an array of values to initialize properties (default null)
+* **$orderBy**: the SQL part of orderBy (default null)
+* **$fetch**: Set **true** to autofetch first record (default true)
+* **$offset**: The SQL offset value (default null)
+* **$limit**: The SQL limit value (default null)
+
+## select()
+
+Alternative to find() with fetch set to true
+
+Arguments:
+* **$values**: an array of values to initialize properties (default null)
+* **$orderBy**: the SQL part of orderBy (default null)
+* **$offset**: The SQL offset value (default null)
+* **$limit**: The SQL limit value (default null)
+
+## search()
+
+Alternative to find() with $fetch set to true and $values to null
+
+Arguments:
+* **$orderBy**: the SQL part of orderBy (default null)
+* **$offset**: The SQL offset value (default null)
+* **$limit**: The SQL limit value (default null)
