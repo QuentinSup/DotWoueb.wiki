@@ -54,7 +54,7 @@ class mycontroller extends dwBasicController {
 }
 ```
 
-> Use `http://yoururl.com/` to show 'hello workd !'
+> Use `http://yoururl.com/` to show 'hello world !'
 
 It is also possible to combine the @Mapping annotation of the method with the class annotations.
 
