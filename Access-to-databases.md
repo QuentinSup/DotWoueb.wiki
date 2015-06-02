@@ -27,9 +27,13 @@ Then, you cann access to the database connection using
 
 This will find record where 'id' value is '1'
 
-`$doc -> id = "1";
-$doc -> find();`
+`$doc -> id = "1"; $doc -> find();`
 
 or
 
 `$doc -> find(array("id" => "1"));`
+
+## List records
+
+`$doc -> find();`
+`do { echo $doc -> id; } while($doc -> fetch());`
