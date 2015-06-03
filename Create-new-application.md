@@ -14,7 +14,7 @@ Create a folder with the name of your app into the 'www' directory.
 
 Create a folder '`web-inf`' under your app (eg. : www/myapp/web-inf), and create an xml file named '`config.xml`'
 
-```
+```xml
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <application>
     <about>
@@ -32,7 +32,7 @@ Create a folder '`web-inf`' under your app (eg. : www/myapp/web-inf), and create
 #### Create .htaccess
 
 Create an '`.htaccess`' file under the app dir and copy / paste the following code :
-```
+```xml
 <Files config.xml>
 <LIMIT GET POST>
 Deny From All
@@ -50,7 +50,7 @@ RewriteRule ^.*$ index.php [NC,L]
 
 Create a file named '`index.php`' under the app dir and copy / paste the following code :
 
-```
+```php
 <?php
 
 include_once('../dw.php');
