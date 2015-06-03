@@ -2,11 +2,11 @@ To connect to a db, you need to specify a connector into app web-inf/config.xml
 
 ### Add connector to config.xml
 
-`
+```xml
     <connectors>
         <connector name="db" type="dbi" dsn="mysqli://user:password@host:port/database" autoconnect="1" />
     </connectors>
-`
+```
 
 * **name**: A custom name to access the connector into the code
 * **type** : specify the database connector to use (need to be 'dbi')
@@ -17,36 +17,40 @@ To connect to a db, you need to specify a connector into app web-inf/config.xml
 
 Then, you cann access to the database connection using
 
-`use dw\dwFramework as dw;`
+```php
+use dw\dwFramework as dw;
 
-`$db = db::App() -> getConnector("db");`
+$db = db::App() -> getConnector("db");
+```
 
 ### Use the table factory
 
-`$doc = $db -> factory("documents");`
+```php
+$doc = $db -> factory("documents");
+```
 
 ### Get a record
 
 This will find record where 'id' value is '1'
 
-`
+```php
     $doc -> id = "1"; $doc -> find();
-`
+```
 
 or
 
-`
+```php
     $doc -> find(array("id" => "1"));
-`
+```
 
 ### List records
 
-`
+```php
     $doc -> find();
     do { 
         echo $doc -> id; 
     } while($doc -> fetch());
-`
+```
 
 ## Methods
 
@@ -86,11 +90,11 @@ Arguments:
 
 Use this method to access to the next record and fetch values to the current object
 
-`
+```
     do {
-        ...
+        // do stuff
     } while($doc -> fetch());
-`
+```
 
 return **false** is there is no more record
 
