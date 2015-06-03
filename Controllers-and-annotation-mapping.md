@@ -8,7 +8,7 @@ By convention, the controllers need to be located under the '`controllers`' dire
 
 Create a new php file under the controllers directory (eg. : mycontroller.php), and create a new php class wich extends the `dw\classes\controllers\dwBasicController`.
 
-```
+```php
 <?php
 
 use dw\classes\controllers\dwBasicController;
@@ -32,7 +32,7 @@ class mycontroller extends dwBasicController {
 
 The dotWoueb framework use an annotation '@Mapping' to match the request and the method to execute.
 
-```
+```php
 @Mapping(value = '/', method = "GET", consumes = "", produces = "")
 ```
 
@@ -41,7 +41,7 @@ The dotWoueb framework use an annotation '@Mapping' to match the request and the
 * **consumes** : the contentType filter (optione). As the method, the function is resolved only if the request contentType match to the value.
 * **produces** : the contentType of the response. If set, the content-type header of the response will be automatically set to the value.
 
-```
+```php
 class mycontroller extends dwBasicController {
 
     /**
@@ -58,7 +58,7 @@ class mycontroller extends dwBasicController {
 
 It is also possible to combine the @Mapping annotation of the method with the global class annotations.
 
-```
+```php
 /**
  * @Mapping(value = '/goto')
  */
@@ -78,7 +78,7 @@ class mycontroller extends dwBasicController {
 
 Multi @Mapping is also supported
 
-```
+```php
 /**
  * @Mapping(value = '/goto')
  */
