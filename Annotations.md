@@ -1,6 +1,4 @@
-# Annotations
-
-## @Mapping
+# @Mapping
 Mapping can be used into controller to set the route
 
 * value The path
@@ -8,7 +6,7 @@ Mapping can be used into controller to set the route
 * consumes The content type to deal with
 * produces The content type for the response
 
-## @Autowire
+# @Autowire
 Autowire annotation can be used to autoset static property of a class
 
 ### logger
