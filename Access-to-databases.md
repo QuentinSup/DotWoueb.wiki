@@ -86,6 +86,15 @@ Arguments:
 * **$offset**: The SQL offset value (default null)
 * **$limit**: The SQL limit value (default null)
 
+### lfind()
+
+Alternative to find() with $fetch set to true, $where to null and $values to null
+
+Arguments:
+* **$limit**: The SQL limit value (default null)
+* **$offset**: The SQL offset value (default null)
+* **$orderBy**: the SQL part of orderBy (default null)
+
 ## fetch()
 
 Use this method to access to the next record and fetch values to the current object
