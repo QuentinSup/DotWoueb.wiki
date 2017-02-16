@@ -11,24 +11,28 @@ Autowire annotation can be used to autoset static property of a class
 
 ### logger
 
-``/**``
-  ``* @Autowire("logger")``
-  ``*/``
-  ``public static $log;``
-
+```php
+/**
+  * @Autowire("logger")
+  */
+  public static $log;
+```
 
 
 ### connector
 
-``/**``
-  ``* @Autowire(value = 'connector', name = 'db')``
-  ``*/``
-  ``public static $db;``
+```php
+/**
+  * @Autowire(value = 'connector', name = 'db')
+  */
+  public static $db;
+```
 
-
-``/**``
-  ``* @Autowire(value = "smtp")``
-  ``*/``
-  ``public static $email;``
+```php
+/**
+  * @Autowire(value = "smtp")
+  */
+  public static $email;
+```
 
 
