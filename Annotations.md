@@ -20,13 +20,14 @@ Autowire annotation can be used to autoset static property of a class
 ### connector
 `
 /**
-  *@Autowire(value = 'connector', name = 'db')
+  * @Autowire(value = 'connector', name = 'db')
   */
   public static $db;
 `
+
 `
 /**
-  *@Autowire(value = 'smtp')
+  * @Autowire(value = 'smtp')
   */
   public static $email;
 
