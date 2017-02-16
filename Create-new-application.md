@@ -34,16 +34,14 @@ Create a folder '`web-inf`' under your app (eg. : www/myapp/web-inf), and create
 Create an '`.htaccess`' file under the app dir and copy / paste the following code :
 ```xml
 <Files config.xml>
-<LIMIT GET POST>
 Deny From All
-</LIMIT>
 </Files>
 RewriteEngine On
 RewriteCond %{REQUEST_FILENAME} -s [OR]
 RewriteCond %{REQUEST_FILENAME} -l [OR]
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteRule ^.*$ - [NC,L]
-RewriteRule ^.*$ index.php [NC,L]
+RewriteRule ^(.*)$ /%{CONTEXT_PREFIX}/index.php [NC,L]
 ```
 
 ### Create loader file
