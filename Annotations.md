@@ -10,25 +10,25 @@ Mapping can be used into controller to set the route
 Autowire annotation can be used to autoset static property of a class
 
 ### logger
-`
-/**
-  *@Autowire('logger')
-  */
-  public static $log;
-`
+
+``/**``
+  ``* @Autowire("logger")``
+  ``*/``
+  ``public static $log;``
+
+
 
 ### connector
-`
-/**
-  * @Autowire(value = 'connector', name = 'db')
-  */
-  public static $db;
-`
 
-`
-/**
-  * @Autowire(value = 'smtp')
-  */
-  public static $email;
+``/**``
+  ``* @Autowire(value = 'connector', name = 'db')``
+  ``*/``
+  ``public static $db;``
 
-`
+
+``/**``
+  ``* @Autowire(value = "smtp")``
+  ``*/``
+  ``public static $email;``
+
+
