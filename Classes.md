@@ -2,10 +2,10 @@
 
 ## dwHttpRequest
 
-### getRequestBody
+### getRequestBody()
 
 Return the body content of a POST / DELETE request
 
-### isJSONContent
+### isJSONContent()
 
 Check the contentType header to determine if the request contains JSON contents
