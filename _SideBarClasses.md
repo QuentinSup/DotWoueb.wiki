@@ -1,1 +1,11 @@
-Classes
+# Classes
+
+## dwHttpRequest
+
+### getRequestBody
+
+Return the body content of a POST / DELETE request
+
+### isJSONContent
+
+Check the contentType header to determine if the request contains JSON contents
