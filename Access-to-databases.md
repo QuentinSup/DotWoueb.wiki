@@ -76,15 +76,25 @@ Arguments:
 * **$offset**: The SQL offset value (default null)
 * **$limit**: The SQL limit value (default null)
 
-### search()
+###  select()
 
-Alternative to find() with $fetch set to true and $where to null
-
+Alternative to find() with $fetch set to true and $values to null
+ 
 Arguments:
-* **$values**: an array of values to initialize properties (default null)
+* **$where**: Optional SQL string to clause WHERE (default null)
 * **$orderBy**: the SQL part of orderBy (default null)
 * **$offset**: The SQL offset value (default null)
 * **$limit**: The SQL limit value (default null)
+
+### list()
+
+Alternative to find() with $fetch set to false
+
+Arguments:
+* **$orderBy**: the SQL part of orderBy (default null)
+* **$offset**: The SQL offset value (default null)
+* **$limit**: The SQL limit value (default null)
+* **$where**: Optional SQL string to clause WHERE (default null)
 
 ### lfind()
 
