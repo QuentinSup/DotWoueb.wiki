@@ -86,9 +86,20 @@ Arguments:
 * **$offset**: The SQL offset value (default null)
 * **$limit**: The SQL limit value (default null)
 
-### list()
+### plist()
 
 Alternative to find() with $fetch set to false
+
+Arguments:
+* **$orderBy**: the SQL part of orderBy (default null)
+* **$offset**: The SQL offset value (default null)
+* **$limit**: The SQL limit value (default null)
+* **$where**: Optional SQL string to clause WHERE (default null)
+
+### all()
+
+Alternative to list().
+CAUTION : IF NO FILTER IS SPECIFIED, all() WILL EXPLICITELY RETURN THE ENTIRE ENTRIES OF THE TABLE
 
 Arguments:
 * **$orderBy**: the SQL part of orderBy (default null)
