@@ -14,3 +14,7 @@ Check the contentType header to determine if the request contains JSON contents
 
 Alias of getRequestBody().
 If the contentType is JSON, convert the content into a json object.
+
+### getRequestUri()
+
+Return the requested uri
