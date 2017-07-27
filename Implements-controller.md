@@ -25,7 +25,9 @@ class mycontroller extends dwBasicController {
 ?>
 ```
 
-> Please notice that the name of the class **must** be strictly identical to the name of the php file (eg. : mycontroller.php > class my controller).
+That's all ! The controller will be automatically be loaded by the framework.
+
+> Please notice that the name of the class **must** be strictly identical to the name of the php file (eg. : mycontroller.php > class mycontroller).
 
 ***
 
