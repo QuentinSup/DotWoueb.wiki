@@ -1,6 +1,8 @@
 ## Multi apps
 Dotwoueb is a native multiple projects framework by design.
 
+Show the [Project structure](Project-structure)
+
 ## Model View Controllers
 With Dotwoueb, it is easy to separate each part of a standard MVC project.
 
