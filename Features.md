@@ -1,0 +1,11 @@
+## Multi apps
+Dotwoueb is a native multiple projects framework by design.
+
+## Model View Controllers
+With Dotwoueb, it is easy to separate each part of a standard MVC project.
+
+## Easy http route map (using route annotations)
+The framework is annotations to simply define HTTP routes.
+
+## Powerfull dynamic and secure database querying
+Querying database and retrieve data with no risk of SQL injection.
