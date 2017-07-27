@@ -12,6 +12,7 @@ See [Implements controller](Implements-controller)
 The framework is annotations to simply define HTTP routes.
 
 See [Annotations](Annotations)
+
 See [Mapping Annotation](Mapping-Annotation)
 
 ## Powerfull dynamic and secure database querying
