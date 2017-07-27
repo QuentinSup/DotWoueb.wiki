@@ -27,4 +27,5 @@ class mycontroller extends dwBasicController {
 
 > Please notice that the name of the class **must** be strictly identical to the name of the php file (eg. : mycontroller.php > class my controller).
 
-See [Mapping annotation](Mapping-annotation)
+**More**
++ See [Mapping annotation](Mapping-annotation)
