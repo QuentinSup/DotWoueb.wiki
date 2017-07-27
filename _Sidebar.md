@@ -10,5 +10,5 @@
 ***
 
 1. Getting Started
-    1. [Project structure](https://github.com/QuentinSup/DotWoueb/wiki/Start-new-webapp)
+    1. [Project structure](https://github.com/QuentinSup/DotWoueb/wiki/Project-structure)
     1. [Start new webapp](https://github.com/QuentinSup/DotWoueb/wiki/Start-new-webapp)
