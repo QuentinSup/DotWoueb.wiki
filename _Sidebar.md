@@ -8,4 +8,6 @@
 
 1. Getting Started
     1. [Project structure](Project-structure)
-    1. [Start new webapp](Start-new-webapp)
+    2. [Start new webapp](Start-new-webapp)
+2. Configuration
+    1. [Access to databases](Access-to-databases)
