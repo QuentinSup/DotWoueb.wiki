@@ -15,4 +15,5 @@
     2. [Mapping annotation](Mapping-annotation)
     3. [Send response](Send-Responses)
 3. Configuration
-    1. [Access to databases](Access-to-databases)
+    1. [The configuration file](Configuration-file)
+    2. [Access to databases](Access-to-databases)
