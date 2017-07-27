@@ -21,7 +21,7 @@ ____ /controllers
         + dw.xml : DotWoueb configuration file
         + log4php.xml : DotWoueb log configuration file
         + <project> directory : contains a project resources
-                 + index.php : project main file (target url to this file for each project)
+            + index.php : project main file (target url to this file for each project)
                  + .htaccess : apache configuration file. Contains url rewriting
                  + controllers directory : contains PHP controllers
                  + web-inf directory : contains project configuration files
