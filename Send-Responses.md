@@ -57,6 +57,7 @@ public updateData(dwHttpRequest &$request, dwHttpResponse &$response, dwModel &$
 ## Return a view
 
 A view is an HTML Smarty template.
+See [https://www.smarty.net/](https://www.smarty.net/) for more information about Smarty.
 
 ```php
 /**
