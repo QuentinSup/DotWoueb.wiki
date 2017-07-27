@@ -21,3 +21,4 @@
     1. [Read table entries](Read-table-entries)
     2. [Update table entry](Update-table-entry)
     3. [Insert table entry](Insert-table-entry)
+    4. [Delete table entry](Delete-table-entry)
