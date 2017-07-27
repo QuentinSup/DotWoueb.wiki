@@ -6,6 +6,8 @@ The database interface is dynamically generated using the remote database defini
 
 ### Use the table factory
 
+Use the factory to create an empty definition of the remote entity table.
+
 ```php
 $doc = $db -> factory("documents");
 ```
