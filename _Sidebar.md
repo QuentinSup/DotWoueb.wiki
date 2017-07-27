@@ -9,5 +9,7 @@
 1. Getting Started
     1. [Project structure](Project-structure)
     2. [Start new webapp](Start-new-webapp)
-2. Configuration
+2. First steps
+    1. [Implements controller](Implements-controller)
+3. Configuration
     1. [Access to databases](Access-to-databases)
