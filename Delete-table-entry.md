@@ -22,4 +22,4 @@ if($doc -> delete()) {
 
 The _delete_ method return true if success.
 
-> If no primary key and not where addition is is defined, the processor will throw an exception to prevent unobvious mass update. To disable this control, user setForEachRow(false) before call the update method.
+> If no primary key and not where addition is is defined, the processor will throw an exception to prevent unobvious mass deletion. To disable this control, user setForEachRow(false) before call the delete method.
