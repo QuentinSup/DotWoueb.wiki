@@ -15,22 +15,23 @@ $doc = $db -> factory("documents");
 This will find record where 'id' value is '1'
 
 ```php
-    $doc -> id = "1"; $doc -> find();
+$doc -> id = "1";
+$doc -> find();
 ```
 
 or
 
 ```php
-    $doc -> find(array("id" => "1"));
+$doc -> find(array("id" => "1"));
 ```
 
 ### List records
 
 ```php
-    $doc -> find();
-    do { 
-        echo $doc -> id; 
-    } while($doc -> fetch());
+$doc -> find();
+do { 
+    echo $doc -> id; 
+} while($doc -> fetch());
 ```
 
 ## Methods
