@@ -25,7 +25,7 @@ ____ /controllers
                 + .htaccess : apache configuration file. Contains url rewriting
                 + controllers directory : contains PHP controllers
                 + web-inf directory : contains project configuration files
-                                 web.xml : Project configuration file
+                                 + web.xml : Project configuration file
                 + webapp directory : put all projects resources (html, css, js, etc...) into this directory.
 
 
