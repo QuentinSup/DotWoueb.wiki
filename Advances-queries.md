@@ -18,6 +18,7 @@ if($rec -> getNumRows() > 0) {
 
 ```
 > SELECT * FROM user WHERE UPPER(lastName) = 'DOE'
+
 > Use {?} into the query string is safer to prevent SQL injection.
 
 ## Methods
