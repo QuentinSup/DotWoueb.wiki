@@ -6,6 +6,8 @@ Mapping can be used into controller to set the route
 * consumes The content type to deal with
 * produces The content type for the response
 
+See [Mapping Annotation](Mapping-Annotation)
+
 # @Autowire
 Autowire annotation can be used to autoset static property of a class
 
