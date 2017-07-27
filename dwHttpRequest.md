@@ -1,5 +1,7 @@
 # dwHttpRequest
 
+This object is implemented by the framework for each request received. It contains usefull methods to easily access to the request data and parameters.
+
 ## Methods
 
 ### getRequestBody()
@@ -10,7 +12,7 @@ Return the body content of a POST / DELETE request
 
 Check the contentType header to determine if the request contains JSON contents
 
-### Body()
+### :star: Body()
 
 Alias of _getRequestBody()._
 If the contentType is JSON, convert the content into a json object.
@@ -31,7 +33,7 @@ Return the HTTP content type header value
 
 Return a request url parameter.
 
-### Param() 
+### :star: Param() 
 
 Alias of getRequestParam()
 
@@ -66,7 +68,7 @@ Return the context value of the request url.
 
 Return the root uri.
 
-### getBaseUri($uri)
+### :star: getBaseUri($uri)
 
 Return an url
 
@@ -74,7 +76,7 @@ Return an url
 
 Return a header value.
 
-### Header()
+### :star: Header()
 
 Alias of _getHeader()_.
 
@@ -86,7 +88,7 @@ Return true if a header exists into the request.
 
 Return the value of a path parameter.
 
-### Path($name)
+### :star: Path($name)
 
 Alias of _getPathVar()_.
 The value is decoded using urldecode() function.
@@ -95,7 +97,6 @@ The value is decoded using urldecode() function.
 
 Return the a file request object.
 
-### File($name)
+### :star: File($name)
 
 Alis of _getUploadedFile()_.
-
