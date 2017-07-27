@@ -1,9 +1,9 @@
 Here is a standard structure of a project : 
 
-- /dw
--- /www
---- /<project>
----- /controllers
+_ /dw
+__ /www
+___ /<project>
+____ /controllers
 ---- /web-inf
 ----- web.xml
 ---- /webapp
