@@ -17,3 +17,5 @@
 3. Configuration
     1. [The configuration file](Configuration-file)
     2. [Configure database access](Configure-a-database-access)
+4. Database manipulation
+    1. Read table entries
