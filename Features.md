@@ -6,7 +6,7 @@ See [Project structure](Project-structure)
 ## Model View Controllers
 With Dotwoueb, it is easy to separate each part of a standard MVC project.
 
-See [Implements controller](Implements controller)
+See [Implements controller](Implements-controller)
 
 ## Easy http route map (using route annotations)
 The framework is annotations to simply define HTTP routes.
