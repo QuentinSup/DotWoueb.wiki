@@ -46,7 +46,7 @@ use dw\enums\HttpStatus;
 /**
  * @Mapping(method = "PUT", value = "rest/data")
  */
-public showInfo(dwHttpRequest &$request, dwHttpResponse &$response, dwModel &$model) {
+public updateData(dwHttpRequest &$request, dwHttpResponse &$response, dwModel &$model) {
     // do stuff here...
     return HttpStatus::OK;
 }
@@ -62,7 +62,7 @@ A view is an HTML Smarty template.
 /**
  * @Mapping(method = "get", value = "welcome")
  */
-public showInfo(dwHttpRequest &$request, dwHttpResponse &$response, dwModel &$model) {
+public showWelcomePage(dwHttpRequest &$request, dwHttpResponse &$response, dwModel &$model) {
     return "view:./resources/welcome.html";
 }
 
