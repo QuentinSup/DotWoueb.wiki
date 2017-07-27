@@ -1,20 +1,5 @@
 Here is a standard structure of a project : 
 
-_ /dw
-__ /www
-___ /<project>
-____ /controllers
----- /web-inf
------ web.xml
----- /webapp
----- index.php
----- .htaccess
---- dw.php
---- dw.xml
---- log4php.xml
-
-
-
 + dw directory : contains DotWoueb framework resources
     + www directory : contains projects directories
         + dw.php : DotWoueb main file
@@ -25,7 +10,7 @@ ____ /controllers
             + .htaccess : apache configuration file. Contains url rewriting
             + controllers directory : contains PHP controllers
             + web-inf directory : contains project configuration files
-                + web.xml : Project configuration file
+                + config.xml : Project configuration file
             + webapp directory : put all projects resources (html, css, js, etc...) into this directory.
 
 
