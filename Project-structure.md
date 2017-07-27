@@ -16,7 +16,7 @@ Here is a standard structure of a project :
 
 
 * dw directory : contains DotWoueb framework resources
- * www directory : contains projects directories
+** www directory : contains projects directories
 * * * dw.php : DotWoueb main file
 * * * dw.xml : DotWoueb configuration file
 *** log4php.xml : DotWoueb log configuration file
