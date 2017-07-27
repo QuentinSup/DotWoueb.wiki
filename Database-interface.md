@@ -24,4 +24,7 @@ $doc -> id = 1;
 $doc -> firstName = 'Johnny';
 $doc -> update();
 ```
-In this case, the dbi processor will detect that 'id' is the primary key of the entity. So it will used the value set as a WHERE statement.
+In this case, the dbi processor will detect that 'id' is the primary key of the entity 'user'. So it will use the value set as a WHERE statement.
+```sql
+UPDATE 'user' SET firstName = 'Johnny' WHERE id = '1';
+```
