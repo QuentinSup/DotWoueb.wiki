@@ -16,4 +16,4 @@
     3. [Send response](Send-Responses)
 3. Configuration
     1. [The configuration file](Configuration-file)
-    2. [Access to databases](Access-to-databases)
+    2. [Configure database access](Configure-a-database-access)
