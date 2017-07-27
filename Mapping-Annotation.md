@@ -8,7 +8,7 @@ The dotWoueb framework use an annotation '@Mapping' to match the request and the
 
 * **value** : the path (required) ('/' mean the root of the website)
 * **method** : the method filter (optional). Could be a valid http method GET, POST, DELETE, PUT. When set, the function is resolved only if the request method match to the value.
-* **consumes** : the contentType filter (optione). As the method, the function is resolved only if the request contentType match to the value.
+* **consumes** : the contentType filter (optional). As the method, the function is resolved only if the request contentType match to the value.
 * **produces** : the contentType of the response. If set, the content-type header of the response will be automatically set to the value.
 
 ```php
