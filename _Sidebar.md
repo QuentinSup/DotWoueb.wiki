@@ -13,5 +13,6 @@
 2. First steps
     1. [Implements controller](Implements-controller)
     2. [Mapping annotation](Mapping-annotation)
+    3. [Send response](Send-Responses)
 3. Configuration
     1. [Access to databases](Access-to-databases)
