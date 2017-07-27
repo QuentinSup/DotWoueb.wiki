@@ -13,7 +13,7 @@ if($doc -> insert()) {
 }
 ```
 
-> INSERT INTO user SET firstName = 'Jhon', lastName = 'Doe';
+> INSERT INTO use(firstName, lastName) VALUE('Jhon', 'Doe');
 
 ## Methods
 
