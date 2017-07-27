@@ -1,6 +1,6 @@
-# Classes
+# dwHttpRequest
 
-## dwHttpRequest
+## Methods
 
 ### getRequestBody()
 
