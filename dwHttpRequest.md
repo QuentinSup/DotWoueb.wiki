@@ -12,9 +12,90 @@ Check the contentType header to determine if the request contains JSON contents
 
 ### Body()
 
-Alias of getRequestBody().
+Alias of _getRequestBody()._
 If the contentType is JSON, convert the content into a json object.
 
-### getRequestUri()
+### getUri()
 
 Return the requested uri
+
+### getMethod()
+
+Return the HTTP Method of the current request (POST, GET, DELETE, etc...)
+
+### getContentType()
+
+Return the HTTP content type header value
+
+### getRequestParam() 
+
+Return a request url parameter.
+
+### Param() 
+
+Alias of getRequestParam()
+
+### getPostParam() 
+
+Return a form parameter.
+
+### getScheme()
+
+Return the scheme value of the request url (default is 'http')
+
+### getHost()
+
+Return the host value of the request.
+Equivalent of $_SERVER['REQUEST_SCHEME']
+
+### getHost()
+
+Return the host value of the request url.
+Equivalent of $_SERVER['HTTP_HOST']
+
+### getProtocol()
+
+Return the protocol value of the request url.
+Equivalent of $_SERVER['SERVER_PROTOCOL']
+
+### getContext()
+
+Return the context value of the request url.
+
+### getRoot()
+
+Return the root uri.
+
+### getBaseUri($uri)
+
+Return an url
+
+### getHeader()
+
+Return a header value.
+
+### Header()
+
+Alias of _getHeader()_.
+
+### isHeaderExists($name)
+
+Return true if a header exists into the request.
+
+### getPathVar($name)
+
+Return the value of a path parameter.
+
+### Path($name)
+
+Alias of _getPathVar()_.
+The value is decoded using urldecode() function.
+
+### getUploadedFile($name)
+
+Return the a file request object.
+
+### File($name)
+
+Alis of _getUploadedFile()_.
+
