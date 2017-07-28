@@ -57,6 +57,7 @@ class myinterceptor implements dwInterceptorInterface {
     </interceptors>
 </config>
 ```
+> The framework take account of the order of the interceptors into the configuration file.
 
 That's it ! The interceptor will be automatically loaded by the framework;
 
@@ -66,9 +67,25 @@ That's it ! The interceptor will be automatically loaded by the framework;
 
 This function is called when the interceptor is loaded by the framework.
 
-
 ## prepareRequest(dwHttpRequest, dwHttpResponse, dwModel) 
 
 This function is called before the treatment of a request.
-Return true or nothing will continue the treatment.
-Return false will stop the treatment.
++ Return **true **or nothing will continue the treatment.
++ Return **false **will stop the treatment.
+
+> If an interceptor return false, the following interceptors **will **continue to be called but the treatment of the request will be stopped.
+
+## processRequest(dwHttpRequest, dwHttpResponse, dwModel) 
+
+This function is called just before the main treatment of a request by the controller.
+
++ Return **true **or nothing will continue the treatment.
++ Return **false **will stop the treatment.
+
+> If an interceptor return false, the following interceptors **will not** continue to be called and the treatment of the request will be stopped.
+
+## terminateRequest(dwHttpRequest, dwHttpResponse, dwModel) 
+
+This function is called after the treatment of a request.
+
+> As _prepareRequest()_, this function is always called for each interceptors.
