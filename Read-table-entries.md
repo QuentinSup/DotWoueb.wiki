@@ -122,9 +122,11 @@ do {
 } while($doc -> fetch());
 ```
 
-## fetchAll()
+## fetchAll(mapFunction = null)
 
 Use this method to return all the entries into an array list in one call.
+
++ mapFunction : an optional map function to filter records. Return nothing to ignore record, or return a different data.
 
 ```php
 $set = $doc -> fetchAll();
@@ -135,6 +137,18 @@ $ary = array();
 do {
     $ary[] = $doc -> toArray();
 } while($doc -> fetch());
+```
+
+```php
+function __map($data) {
+   if($data['name'] == 'John') {
+      return; // Ignore John record
+   }
+   $data['flag'] = 1; // Append new attribute
+   return $data;
+}
+
+$set = $doc -> fetchAll("__map");
 ```
 
 ## export()
