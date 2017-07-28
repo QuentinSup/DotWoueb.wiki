@@ -95,3 +95,23 @@ You can now retrieve your custom connector instance from the code implementation
 $customConnector = dw::App() -> getConnector("mycustom"); // use the 'name' attribute of xml configuration
 $attr = $customConnecter -> attr;
 ```
+
+## The dwConnectorInterface interface
+
+### static getName()
+
+This function have to return the identifier name of the connector.
+
+### digestConfig(xml)
+
+This method is called when the framework is loading the connector. The xml argument contains the XML Connector Tag of the configuration file.
+
+### prepare()
+
+This method is called when the framework is preparing objects for a request.
+
+### getInstance()
+
+This function has to return an object containing functions and methods of the third party component, or the connector itself if there is no specific component object to return.
+
+Is is called when the code calls _getConnector(name)_;
