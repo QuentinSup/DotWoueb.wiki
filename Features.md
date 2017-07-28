@@ -17,3 +17,5 @@ See [Annotations](Annotations)
 
 ## Powerfull dynamic and secure database querying
 Querying database and retrieve data with no risk of SQL injection.
+
+See [Database interface](Database-interface)
