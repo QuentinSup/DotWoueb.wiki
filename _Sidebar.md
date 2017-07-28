@@ -34,5 +34,6 @@
         3. [server](server)
         4. [session](session)
     2. Commons classes
-        1. [dwRequestFile](dwRequestFile)
-        2. [dwSession](dwSession)
+        1. [dwHttpRequest](dwHttpRequest)
+        2. [dwRequestFile](dwRequestFile)
+        3. [dwSession](dwSession)
