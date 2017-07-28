@@ -30,6 +30,6 @@
 5. More
     1. Accessors
         1. [ary](ary)
-        2. [ary](request)
-        3. [ary](server)
-        4. [ary](session)
+        2. [request](request)
+        3. [server](server)
+        4. [session](session)
