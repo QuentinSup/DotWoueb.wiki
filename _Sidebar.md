@@ -27,12 +27,13 @@
     5. [Delete table entry](Delete-table-entry)
     6. [Advanced queries](Advances-queries)
 5. More
-    1. Accessors
+    1. [Annotations](Annotations)
+    2. Accessors
         1. [ary](ary)
         2. [request](request)
         3. [server](server)
         4. [session](session)
-    2. Commons classes
+    3. Commons classes
         1. [dwHttpRequest](dwHttpRequest)
         2. [dwRequestFile](dwRequestFile)
         3. [dwSession](dwSession)
