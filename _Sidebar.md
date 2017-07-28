@@ -16,6 +16,9 @@
     3. [Send response](Send-Responses)
 3. Configuration
     1. [The configuration file](Configuration-file)
+        1. [Connectors](Connectors)
+        2. [Interceptors](Interceptors)
+        3. [Security adapters](Security-adapters)
     2. [Configure database access](Configure-a-database-access)
 4. Database manipulation
     1. [Introduction](Database-interface)
