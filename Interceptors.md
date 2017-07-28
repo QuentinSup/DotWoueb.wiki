@@ -70,10 +70,10 @@ This function is called when the interceptor is loaded by the framework.
 ## prepareRequest(dwHttpRequest, dwHttpResponse, dwModel) 
 
 This function is called before the treatment of a request.
-+ Return **true **or nothing will continue the treatment.
-+ Return **false **will stop the treatment.
++ Return **true** or nothing will continue the treatment.
++ Return **false** will stop the treatment.
 
-> If an interceptor return false, the following interceptors **will **continue to be called but the treatment of the request will be stopped.
+> If an interceptor return false, the following interceptors **will** continue to be called but the treatment of the request will be stopped.
 
 ## processRequest(dwHttpRequest, dwHttpResponse, dwModel) 
 
