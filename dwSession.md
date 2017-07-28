@@ -1,4 +1,4 @@
-# dwRequestFile
+# dwSession
 
 This object is used to manipulate data into session.
 
