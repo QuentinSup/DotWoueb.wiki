@@ -1,26 +1,10 @@
-The security adapters could be used to control the grand accesses of a request.
+The security adapters could be used to control the grant access of a request.
 
 # Quick use
 
-## BASIC Authorization
+## Add BASIC Authorization
 
-The BASIC Authorization access could be activated using the @Security annotation.
-
-### Add annotation to a method of a controller
-```php
-<?php
-/**
- * @Mapping(method = 'get', value = 'admin')
- * @Security(value = 'basic')
- */
-public function processRequest(dwHttpRequest $request, dwHttpResponse $response, dwModel $model) {
-    return true; // false will interrupt the treatment of the request
-}
-
-?>
-```
-
-## Register the BASIC security adapter into configuration
+### Register the BASIC security adapter into configuration
 ```xml
 <config>
     <security>
@@ -38,33 +22,101 @@ public function processRequest(dwHttpRequest $request, dwHttpResponse $response,
 ```
 > The framework take account of the order of the adapters into the configuration file.
 
+> The 'class' attribute is used to load the adapter PHP class.
 
+### Add annotation to a method of a controller
 
-# The dwSecurityAdapterInterfaceinterface
+The BASIC Authorization access could be activated using the @Security annotation.
 
-## init()
+```php
+<?php
+/**
+ * @Mapping(method = 'get', value = 'admin')
+ * @Security(value = 'basic')
+ */
+public function adminPage(dwHttpRequest $request, dwHttpResponse $response, dwModel $model) {
+    // ...
+}
 
-This function is called when the interceptor is loaded by the framework.
+?>
+```
 
-## prepareRequest(dwHttpRequest, dwHttpResponse, dwModel) 
+# Make your own
 
-This function is called before the treatment of a request.
-+ Return **true** or nothing will continue the treatment.
-+ Return **false** will stop the treatment.
+## Create a new security adapter class 
 
-> If an interceptor return false, the following interceptors **will** continue to be called but the treatment of the request will be stopped.
+The PHP class need to inherit _dwSecurityAdapterInterfaceinterface_.
+Put the new file into the following directory of the framework 'adapters/security/'.
 
-## processRequest(dwHttpRequest, dwHttpResponse, dwModel) 
+For example : 'adapters/security/JhonDoeAuthorization.php';
 
-This function is called just before the main treatment of a request by the controller.
+```php
+<?php 
 
-+ Return **true** or nothing will continue the treatment.
-+ Return **false** will interrupt immediately the treatment.
+namespace dw\adapters\security;
 
-> If an interceptor return false, the following interceptors **will not** continue to be called and the treatment of the request will be stopped.
+use dw\classes\dwSecurityAdapterInterface;
+use dw\classes\dwHttpRequest;
+use dw\classes\dwHttpResponse;
 
-## terminateRequest(dwHttpRequest, dwHttpResponse, dwModel) 
+class JohnDoeAuthorization implements dwSecurityAdapterInterface {
 
-This function is called after the treatment of a request.
+    public function digestConfig($xml) {}
 
-> As _prepareRequest()_, this function is always called for each interceptors.
+    public function prepare() {}
+
+   /**
+    * Authorize only request with a custom header value equals to "JohnDoe"
+    */
+    public function control(dwHttpRequest $request, dwHttpResponse $response) {
+        $headerValue = $request -> Header('MySecurityHeader');
+        return $headerValue && ($headerValue == 'JohnDoe');
+    }
+}
+?>
+```
+> The class name need to match with the name of the file. Here : 'JohnDoeAuthorization'
+
+## Register the security adapter into configuration
+```xml
+<config>
+    <security>
+        <adapters>
+            <adapter name="JhonDoeAdapter" class="dw\adapters\security\JhonDoeAuthorization">
+                <!-- no custom configuration is needed -->
+            </adapter>
+        </adapters>
+    </security>
+</config>
+```
+> The 'class' attribute is used to load the adapter PHP class : if you change or locate the PHP file in another directory, you have to deal with it.
+
+### Add annotation to a method of a controller
+```php
+<?php
+/**
+ * @Mapping(method = 'get', value = 'admin')
+ * @Security(value = 'JohnDoeAdapter')
+ */
+public function adminPage(dwHttpRequest $request, dwHttpResponse $response, dwModel $model) {
+    // ...
+}
+
+?>
+```
+> Notice that you can had multiple @Security annotations for a request. In this case, all the security controls need to be OK.
+
+# The dwSecurityAdapterInterface interface
+
+### digestConfig(xml)
+
+This method is called when the framework is loading the adapter. The xml argument contains the XML adapter Tag of the configuration file.
+
+### prepare()
+
+This method is called when the framework is preparing objects for a request.
+
+### control(dwHttpRequest, dwHttpResponse)
+
+This function is called by the framework to control the access of a request.
+Return false will stop the treatment and return a FORBIDDEN status to the request.
