@@ -20,7 +20,6 @@ Autowire annotation can be used to autoset static property of a class
   public static $log;
 ```
 
-
 ### connector
 
 ```php
@@ -32,9 +31,43 @@ Autowire annotation can be used to autoset static property of a class
 
 ```php
 /**
-  * @Autowire(value = "smtp")
+  * @Autowire(value = "connector", name = 'smtp')
   */
-  public static $email;
+  public static $smtp;
+```
+### session
+
+```php
+/**
+  * @Autowire(value = "session")
+  */
+  public static $session;
 ```
 
+# @Security
+Use Security to control accesses to resources.
 
+```php
+/**
+  * @Mapping(value = 'adminPage')
+  * @Security(value = 'basic')
+  */
+  public function showAdminPage() {}
+```
+
+# @DatabaseEntity
+Use DatabaseEntity to autoset a static property by an instance of a dbi entity.
+
+```php
+ /**
+  * @DatabaseEntity(value = "user")
+  */
+  public static $userEntity;
+```
+
+```php
+ /**
+  * @DatabaseEntity(value = "user", dbname="db1")
+  */
+  public static $userEntity;
+```
