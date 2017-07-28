@@ -100,3 +100,5 @@ Return the a file request object.
 ### :star: File($name)
 
 Alis of _getUploadedFile()_.
+
+See [dwRequestFile](dwRequestFile)
