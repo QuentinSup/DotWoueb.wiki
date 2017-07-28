@@ -10,7 +10,7 @@ use dw\accessors\request;
 
 ## Methods
 
-### static get(name, defaultValue = null, formatFunction = 'trim')
+### :star: static get(name, defaultValue = null, formatFunction = 'trim')
 
 Use get() to get a value from the $_REQUEST global var.
 
@@ -42,10 +42,10 @@ Example :
 ```php
 request::set('name', 'Jhon');
 ```
-> $REQUEST['name'] is 'Jhon'
+> $_REQUEST['name'] is 'Jhon'
 
 
-### static is_set(name)
+### :star: static is_set(name)
 
 Use is_set() to check if the parameter is set into $_REQUEST.
 
@@ -57,7 +57,7 @@ Example :
 $b = request::is_set('name');
 ```
 
-### static &getRequestFile(name)
+### :star: static &getRequestFile(name)
 
 Use getRequestFile() to retrieve an uploaded file
 
