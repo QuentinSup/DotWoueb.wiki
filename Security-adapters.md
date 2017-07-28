@@ -40,6 +40,7 @@ public function adminPage(dwHttpRequest $request, dwHttpResponse $response, dwMo
 
 ?>
 ```
+> When access to '/admin', a BASIC dialog will be shown to the user. And only the user/password defined into the configuration file will be granted (here : 'john/admin')
 
 # Make your own
 
