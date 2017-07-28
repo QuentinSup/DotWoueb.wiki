@@ -25,6 +25,7 @@ Clean current session and start a NEW one with a new session id.
 ### save()
 
 Save the current data and release session lock.
+Use it for concurrent access to the session.
 
 ### set(name, value)
 
