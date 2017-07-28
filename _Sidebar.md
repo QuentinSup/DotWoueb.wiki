@@ -11,7 +11,7 @@
     2. [Start new webapp](Start-new-webapp)
 2. First steps
     1. [Implements controller](Implements-controller)
-    2. [Mapping annotation](Mapping-annotation)
+    2. [Route map](Route-map)
     3. [Send response](Send-Responses)
 3. Configuration
     1. [The configuration file](Configuration-file)
