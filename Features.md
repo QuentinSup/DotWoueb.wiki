@@ -11,7 +11,7 @@ See [Implements controller](Implements-controller)
 ## Easy http route map (using route annotations)
 The framework is annotations to simply define HTTP routes.
 
-See [Route map](Route map)
+See [Route map](Route-map)
 
 See [Mapping Annotation](Mapping-Annotation)
 
