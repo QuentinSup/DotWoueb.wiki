@@ -12,6 +12,7 @@ public function index(dwHttpRequest $request, dwHttpResponse $response, dwModel 
     /// ...
 }
 ```
+> See [Mapping annotation](Mapping-annotation)
 
 But it is also possible to do it by code implementation.
 ```php
