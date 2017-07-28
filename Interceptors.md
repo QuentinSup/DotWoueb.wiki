@@ -79,8 +79,8 @@ This function is called before the treatment of a request.
 
 This function is called just before the main treatment of a request by the controller.
 
-+ Return **true **or nothing will continue the treatment.
-+ Return **false **will stop the treatment.
++ Return **true** or nothing will continue the treatment.
++ Return **false** will interrupt immediately the treatment.
 
 > If an interceptor return false, the following interceptors **will not** continue to be called and the treatment of the request will be stopped.
 
