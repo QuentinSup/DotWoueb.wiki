@@ -20,7 +20,7 @@ Use get() to get a value from an array.
 + formatFunction : is the function to call to format the returned value
 + autoset : if true and the value does not exists, auto set the array with the _defaultValue_
 
-Use get() with a sequential array
+Example : use with a sequential array
 
 ```php
 $fruits = array("lemon", "orange", "apple", "ananas");
@@ -28,7 +28,7 @@ $fruit = ary::get($fruits, 0);
 ```
 > $fruit is 'lemon'
 
-Use get() with an associative array
+Example : use with an associative array
 
 ```php
 $fruits = array("lem" => "lemon", "ora" => "orange", "app" => "apple", "ana" => "ananas");
@@ -36,7 +36,7 @@ $fruit = ary::get($fruits, 'ora');
 ```
 > $fruit is 'orange'
 
-Use get() with an associative array (and an index)
+Example : use with an associative array (and an index)
 
 ```php
 $fruits = array("lem" => "lemon", "ora" => "orange", "app" => "apple", "ana" => "ananas");
@@ -52,7 +52,7 @@ Use set() to set a new value into the array.
 + name: the key or the index
 + value : the value to set
 
-Use set() with a sequential array
+Example : use with a sequential array
 
 ```php
 $fruits = array("lemon", "orange", "apple", "ananas");
@@ -60,7 +60,7 @@ ary::set($fruits, 0, "banana");
 ```
 > $fruits is array("banana", "orange", "apple", "ananas")
 
-Use set() with an associative array
+Example : use with an associative array
 
 ```php
 $fruits = array("lem" => "lemon", "ora" => "orange");
@@ -112,7 +112,7 @@ Use is_set() to test if the name exists into the array
 + array : the array
 + name : key or index
 
-Use is_set() with an associative array
+Example : use with an associative array
 
 ```php
 $fruits = array("lem" => "lemon", "ora" => "orange");
@@ -120,7 +120,7 @@ $b = ary::is_set($fruits, "lem");
 ```
 > $b is true
 
-Use is_set() with a sequential array
+Example : use with a sequential array
 
 ```php
 $fruits = array("lemon", "orange");
@@ -135,7 +135,7 @@ Use exists() to test if the name or the index exists into the array
 + array : the array
 + value: key or value
 
-Use exists() with an associative array
+Example : use with an associative array
 
 ```php
 $fruits = array("lem" => "lemon", "ora" => "orange");
@@ -143,7 +143,7 @@ $b = ary::exists($fruits , "lem");
 ```
 > $b is true
 
-Use exists() with a sequential array
+Example : use with a sequential array
 
 ```php
 $fruits = array("lemon", "orange");
