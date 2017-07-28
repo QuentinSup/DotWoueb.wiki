@@ -117,6 +117,7 @@ The optional path parameters is also taken account into the route score.
 ```
 The final route map will determine this priority :
 ```http
+/index
 /main/index
 /main/:page
 /main/:page?
