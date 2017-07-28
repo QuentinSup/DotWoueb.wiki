@@ -1,9 +1,8 @@
 [Wiki home](https://github.com/QuentinSup/DotWoueb/wiki)
 ***  
 
-[Features](Features)
-+ [Annotations](Annotations)
-
++ [Features](Features)
++ [Laboratory](Laboratory)
 
 ***
 
