@@ -20,3 +20,7 @@ function __index() {
 $routeMap = dw::App() -> getRouteMap();
 $routeMap -> addRoute("/", "__index", "get");
 ```
+
+***
+More
++ [Mapping annotation](Mapping-annotation)
