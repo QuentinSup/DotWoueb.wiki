@@ -102,15 +102,54 @@ Arguments:
 
 ## fetch()
 
-Use this method to access to the next record and fetch values to the current object
+Use this method to access to the next record and fetch values to the current object.
+Return **false** is there is no more record.
 
-```
-    do {
-        // do stuff
-    } while($doc -> fetch());
+```php
+do {
+    // do stuff
+} while($doc -> fetch());
 ```
 
-return **false** is there is no more record
+## toArray()
+
+Use this method to return an associative array with all the attributes of the current record and their values.
+
+```php
+$ary = array();
+do {
+    $ary[] = $doc -> toArray();
+} while($doc -> fetch());
+```
+
+## fetchAll()
+
+Use this method to return all the entries into an array list in one call.
+
+```php
+$set = $doc -> fetchAll();
+```
+is equivalent to
+```php
+$ary = array();
+do {
+    $ary[] = $doc -> toArray();
+} while($doc -> fetch());
+```
+
+## export()
+
+Use this method to return an independant object with all the attributes of the current record and their values.
+
+see [dwObject](dwObject)
+
+```php
+$ary = array();
+do {
+    $rec = $doc -> export();
+    $ary[] = $rec -> id;
+} while($doc -> fetch());
+```
 
 ## N()
 
