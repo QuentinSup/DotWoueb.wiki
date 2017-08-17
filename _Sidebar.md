@@ -2,6 +2,7 @@
 ***  
 
 + [Features](Features)
++ [Thirds components](Thirds-components)
 + [Laboratory](Laboratory)
 
 ***
