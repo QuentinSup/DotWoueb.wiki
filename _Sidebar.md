@@ -29,6 +29,7 @@
     6. [Advanced queries](Advances-queries)
 5. More
     1. [Annotations](Annotations)
+        1. [@Mapping](Mapping-Annotation)
     2. Accessors
         1. [ary](ary)
         2. [request](request)
